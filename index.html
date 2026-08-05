@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlazeWatch — Fire &amp; Emergency Response</title>
+<meta name="description" content="24/7 fire emergency response, rescue operations and public safety services.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="preloader">
+  <div class="loader">
+    <i class="fas fa-fire-flame-curved"></i>
+    <p>Loading…</p>
+  </div>
+</div>
+
+<!-- Emergency Alert Bar -->
+<div class="alert-bar" id="alertBar">
+  <div class="alert-content">
+    <i class="fas fa-triangle-exclamation"></i>
+    <span>Active emergency? Dial <strong>101</strong> immediately — don't wait on this site.</span>
+    <button class="alert-close" onclick="closeAlert()" aria-label="Dismiss alert">&times;</button>
+  </div>
+</div>
+
+<!-- Navigation -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo">
+      <i class="fas fa-fire-flame-curved"></i>
+      <span>Blaze<span class="highlight">Watch</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#alerts">Alerts</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="tel:101" class="emergency-btn pulse"><i class="fas fa-phone-alt"></i> Emergency: 101</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="hero-slider">
+    <div class="slide active" style="background-image:url('images/hero-1.svg');"></div>
+    <div class="slide" style="background-image:url('images/hero-2.svg');"></div>
+    <div class="slide" style="background-image:url('images/hero-3.svg');"></div>
+  </div>
+  <div class="hero-content">
+    <h1 class="hero-title">When Seconds Count,<br>We're <span class="text-fire">Already Moving</span></h1>
+    <p class="hero-subtitle">24/7 fire suppression, rescue operations and emergency medical support for the whole city — backed by trained crews and community safety programs.</p>
+    <div class="hero-buttons">
+      <a href="tel:101" class="btn btn-danger"><i class="fas fa-phone-alt"></i> Call 101 Now</a>
+      <a href="#services" class="btn btn-outline"><i class="fas fa-info-circle"></i> Our Services</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item"><div class="stat-number" data-target="48">0</div><div class="stat-label">Years of Service</div></div>
+      <div class="stat-item"><div class="stat-number" data-target="12400">0</div><div class="stat-label">Lives Assisted</div></div>
+      <div class="stat-item"><div class="stat-number" data-target="210">0</div><div class="stat-label">Active Firefighters</div></div>
+      <div class="stat-item"><div class="stat-number" data-target="96">0</div><div class="stat-label">% On-Time Response</div></div>
+    </div>
+  </div>
+  <div class="hero-scroll"><a href="#about" aria-label="Scroll to About"><i class="fas fa-chevron-down"></i></a></div>
+</section>
+
+<div class="hazard-bar"></div>
+
+<!-- About -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Who We Are</span>
+      <h2 class="section-title">Dedicated to <span class="text-fire">Protecting</span> the City</h2>
+      <p class="section-desc">On the frontline of fire emergency response since 1978</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-content">
+        <h3>Your Safety Is the Mission</h3>
+        <p>BlazeWatch is the city's fire protection and emergency response service, covering everything from structural fires to large-scale disaster response. Crews train year-round to handle any situation the city throws at them.</p>
+        <p>We work alongside police, hospitals and municipal teams to keep response times short and outcomes safe — plus we run year-round fire-prevention education for schools, offices and residential communities.</p>
+        <div class="about-features">
+          <div class="feature">
+            <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+            <div class="feature-text"><h4>Rapid Response</h4><p>Average time on-scene under 6 minutes</p></div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon"><i class="fas fa-shield-halved"></i></div>
+            <div class="feature-text"><h4>24/7 Availability</h4><p>Control room staffed around the clock</p></div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon"><i class="fas fa-users"></i></div>
+            <div class="feature-text"><h4>Trained Crews</h4><p>Certified officers across every unit</p></div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon"><i class="fas fa-helmet-safety"></i></div>
+            <div class="feature-text"><h4>Modern Equipment</h4><p>Fleet upgraded on a rolling basis</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="about-image">
+        <div class="image-wrapper">
+          <img src="images/hero-3.svg" alt="Fire crew and engine on a night response">
+          <div class="experience-badge"><span class="exp-number">48+</span><span class="exp-text">Years of Service</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-tag">What We Do</span>
+      <h2 class="section-title">Our Emergency <span class="text-fire">Services</span></h2>
+      <p class="section-desc">Full-scope fire safety and emergency response, city-wide</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-fire"></i></div>
+        <h3>Fire Suppression</h3>
+        <p>Rapid containment and extinguishing of structural, vehicle and wildland fires.</p>
+        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-person-running"></i></div>
+        <h3>Rescue Operations</h3>
+        <p>Extrication, high-angle and confined-space rescue for trapped or injured people.</p>
+        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-truck-medical"></i></div>
+        <h3>Medical Emergency</h3>
+        <p>First-response medical support and ambulance coordination during incidents.</p>
+        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-triangle-exclamation"></i></div>
+        <h3>Hazardous Materials</h3>
+        <p>Specialist response to chemical spills, gas leaks and hazmat incidents.</p>
+        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-siren"></i></div>
+        <h3>Fire Prevention</h3>
+        <p>Safety inspections, code compliance audits and prevention planning for businesses.</p>
+        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-water"></i></div>
+        <h3>Disaster Relief</h3>
+        <p>Coordinated response to floods, building collapses and storm damage.</p>
+        <a href="#contact" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team -->
+<section class="team section" id="team">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Our People</span>
+      <h2 class="section-title">Meet the <span class="text-fire">Command Team</span></h2>
+      <p class="section-desc">The officers leading the city's emergency response</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-img">
+          <i class="fas fa-user-shield"></i>
+          <div class="team-social"><a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a><a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a><a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a></div>
+        </div>
+        <div class="team-info"><h4>Chief Daniel Reyes</h4><span>Fire Chief</span><p>28 years leading citywide emergency operations.</p></div>
+      </div>
+      <div class="team-card">
+        <div class="team-img">
+          <i class="fas fa-user-shield"></i>
+          <div class="team-social"><a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a><a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a><a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a></div>
+        </div>
+        <div class="team-info"><h4>Priya Nair</h4><span>Deputy Chief</span><p>Leads disaster management and inter-agency coordination.</p></div>
+      </div>
+      <div class="team-card">
+        <div class="team-img">
+          <i class="fas fa-user-shield"></i>
+          <div class="team-social"><a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a><a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a><a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a></div>
+        </div>
+        <div class="team-info"><h4>Marcus Ortega</h4><span>Captain, Rescue Division</span><p>Specialist in urban search and rescue operations.</p></div>
+      </div>
+      <div class="team-card">
+        <div class="team-img">
+          <i class="fas fa-user-shield"></i>
+          <div class="team-social"><a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a><a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a><a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a></div>
+        </div>
+        <div class="team-info"><h4>Lt. Emily Chen</h4><span>HazMat Unit</span><p>Certified hazmat specialist with 14 years experience.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Alerts -->
+<section class="alerts-section section" id="alerts">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Stay Informed</span>
+      <h2 class="section-title">Emergency <span class="text-fire">Alerts</span></h2>
+      <p class="section-desc">Live advisories and safety notices for the district</p>
+    </div>
+    <div class="alerts-grid">
+      <div class="alert-card high">
+        <div class="alert-badge">HIGH</div>
+        <div class="alert-date"><i class="fas fa-calendar-alt"></i> Jul 18, 2026</div>
+        <h3>Red Flag Fire Warning</h3>
+        <p>Dry, high-wind conditions expected through the weekend. Outdoor burning is prohibited citywide — report smoke immediately.</p>
+        <div class="alert-footer"><span><i class="fas fa-map-marker-alt"></i> All Districts</span><a href="#contact" class="btn btn-sm">Report Incident</a></div>
+      </div>
+      <div class="alert-card medium">
+        <div class="alert-badge">MEDIUM</div>
+        <div class="alert-date"><i class="fas fa-calendar-alt"></i> Jul 14, 2026</div>
+        <h3>Free Safety Workshop</h3>
+        <p>Community fire-safety workshop this Saturday — evacuation drills, extinguisher handling, and home safety checks.</p>
+        <div class="alert-footer"><span><i class="fas fa-map-marker-alt"></i> Community Hall</span><a href="#contact" class="btn btn-sm">Register</a></div>
+      </div>
+      <div class="alert-card low">
+        <div class="alert-badge">INFO</div>
+        <div class="alert-date"><i class="fas fa-calendar-alt"></i> Jul 10, 2026</div>
+        <h3>New Station Operational</h3>
+        <p>Station 9 is now live in the East District, adding 14 firefighters and 2 rescue units to the response fleet.</p>
+        <div class="alert-footer"><span><i class="fas fa-map-marker-alt"></i> East District</span><a href="#contact" class="btn btn-sm">Learn More</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="gallery section" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Our Work</span>
+      <h2 class="section-title">Response <span class="text-fire">Gallery</span></h2>
+      <p class="section-desc">Firefighting, rescue and community outreach in action</p>
+    </div>
+    <div class="gallery-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="fire">Fire Response</button>
+      <button class="filter-btn" data-filter="rescue">Rescue</button>
+      <button class="filter-btn" data-filter="training">Training</button>
+      <button class="filter-btn" data-filter="community">Community</button>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item" data-category="fire">
+        <img src="images/gallery-fire1.svg" alt="Structural fire response">
+        <div class="gallery-overlay"><h4>Structural Fire Response</h4><p>Fire Suppression</p></div>
+        <a href="#" class="gallery-expand" aria-label="Expand image"><i class="fas fa-expand"></i></a>
+      </div>
+      <div class="gallery-item" data-category="rescue">
+        <img src="images/gallery-rescue1.svg" alt="Vehicle extrication rescue">
+        <div class="gallery-overlay"><h4>Vehicle Extrication</h4><p>Rescue Operations</p></div>
+        <a href="#" class="gallery-expand" aria-label="Expand image"><i class="fas fa-expand"></i></a>
+      </div>
+      <div class="gallery-item" data-category="training">
+        <img src="images/gallery-training1.svg" alt="Extinguisher training drill">
+        <div class="gallery-overlay"><h4>Extinguisher Drill</h4><p>Training</p></div>
+        <a href="#" class="gallery-expand" aria-label="Expand image"><i class="fas fa-expand"></i></a>
+      </div>
+      <div class="gallery-item" data-category="community">
+        <img src="images/gallery-community1.svg" alt="Community safety day event">
+        <div class="gallery-overlay"><h4>Community Safety Day</h4><p>Community</p></div>
+        <a href="#" class="gallery-expand" aria-label="Expand image"><i class="fas fa-expand"></i></a>
+      </div>
+      <div class="gallery-item" data-category="fire">
+        <img src="images/gallery-fire2.svg" alt="Fire engine on scene">
+        <div class="gallery-overlay"><h4>Engine Response</h4><p>Fire Suppression</p></div>
+        <a href="#" class="gallery-expand" aria-label="Expand image"><i class="fas fa-expand"></i></a>
+      </div>
+      <div class="gallery-item" data-category="rescue">
+        <img src="images/gallery-rescue2.svg" alt="High-angle rope rescue">
+        <div class="gallery-overlay"><h4>High-Angle Rescue</h4><p>Rescue Operations</p></div>
+        <a href="#" class="gallery-expand" aria-label="Expand image"><i class="fas fa-expand"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title">Report an <span class="text-fire">Emergency</span></h2>
+      <p class="section-desc">For life-threatening emergencies, always call 101 first</p>
+    </div>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <div class="contact-card">
+          <h3>Emergency Contacts</h3>
+          <div class="contact-item"><div class="contact-icon"><i class="fas fa-phone-alt"></i></div><div><h4>Emergency Line</h4><a href="tel:101">101</a></div></div>
+          <div class="contact-item"><div class="contact-icon"><i class="fas fa-phone"></i></div><div><h4>Non-Emergency</h4><a href="tel:+911415550199">+91 141 555 0199</a></div></div>
+          <div class="contact-item"><div class="contact-icon"><i class="fas fa-envelope"></i></div><div><h4>Email</h4><a href="mailto:control@blazewatch.example">control@blazewatch.example</a></div></div>
+          <div class="contact-item"><div class="contact-icon"><i class="fas fa-location-dot"></i></div><div><h4>Headquarters</h4><p>Station Road, City Center</p></div></div>
+          <div class="contact-item"><div class="contact-icon"><i class="fas fa-clock"></i></div><div><h4>Office Hours</h4><p>24/7 Emergency Response<br>Admin: Mon–Sat, 9 AM–6 PM</p></div></div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="contact-form-wrapper">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <div class="form-row">
+              <div class="form-control"><label for="firstName">First Name *</label><input type="text" id="firstName" name="firstName" required></div>
+              <div class="form-control"><label for="lastName">Last Name *</label><input type="text" id="lastName" name="lastName" required></div>
+            </div>
+          </div>
+          <div class="form-group">
+            <div class="form-row">
+              <div class="form-control"><label for="email">Email *</label><input type="email" id="email" name="email" required></div>
+              <div class="form-control"><label for="phone">Phone</label><input type="tel" id="phone" name="phone"></div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject *</label>
+            <select id="subject" name="subject" required>
+              <option value="">Select a subject</option>
+              <option value="emergency">Emergency Report</option>
+              <option value="fire-hazard">Fire Hazard Report</option>
+              <option value="safety-inspection">Safety Inspection Request</option>
+              <option value="training">Training Inquiry</option>
+              <option value="volunteer">Volunteer Application</option>
+              <option value="feedback">Feedback / Complaint</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Urgency Level</label>
+            <div class="urgency-options">
+              <label class="urgency-option"><input type="radio" name="urgency" value="low" checked><span class="urgency-label low">Low</span></label>
+              <label class="urgency-option"><input type="radio" name="urgency" value="medium"><span class="urgency-label medium">Medium</span></label>
+              <label class="urgency-option"><input type="radio" name="urgency" value="high"><span class="urgency-label high">High</span></label>
+              <label class="urgency-option"><input type="radio" name="urgency" value="critical"><span class="urgency-label critical">Critical</span></label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="location">Incident Location</label>
+            <input type="text" id="location" name="location" placeholder="Enter address or landmark">
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" required placeholder="Describe the situation in detail…"></textarea>
+          </div>
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="confirm" name="confirm" required>
+              <span>I confirm this is a genuine report and understand that life-threatening emergencies should go straight to 101.</span>
+            </label>
+          </div>
+          <button type="submit" class="btn btn-danger btn-full"><i class="fas fa-paper-plane"></i> Submit Report</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col about-col">
+          <a href="#home" class="footer-logo"><i class="fas fa-fire-flame-curved"></i><span>Blaze<span class="highlight">Watch</span></span></a>
+          <p>Protecting the city through rapid emergency response, prevention education, and round-the-clock readiness.</p>
+          <a href="tel:101" class="btn btn-danger btn-sm"><i class="fas fa-phone-alt"></i> Emergency: 101</a>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#team">Our Team</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Fire Suppression</a></li>
+            <li><a href="#services">Rescue Operations</a></li>
+            <li><a href="#services">Medical Emergency</a></li>
+            <li><a href="#services">HazMat Response</a></li>
+            <li><a href="#services">Fire Prevention</a></li>
+            <li><a href="#services">Disaster Relief</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Safety Tips</h4>
+          <div class="tips-list">
+            <div class="tip-item"><i class="fas fa-fire-extinguisher"></i><p>Know your fire exits and evacuation routes.</p></div>
+            <div class="tip-item"><i class="fas fa-bell"></i><p>Test smoke detectors monthly; replace batteries yearly.</p></div>
+            <div class="tip-item"><i class="fas fa-person-walking"></i><p>Practice a home fire drill twice a year.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="footer-bottom-content">
+        <p>&copy; 2026 BlazeWatch Fire &amp; Emergency Services. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" aria-label="Close image">&times;</button>
+  <img src="" alt="Gallery Image" id="lightboxImg">
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
